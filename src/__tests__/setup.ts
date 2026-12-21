@@ -1,0 +1,10 @@
+process.env.DB_HOST = "localhost";
+process.env.DB_PORT = "3309";
+process.env.DB_NAME = "notifications_test";
+process.env.DB_USER = "test";
+process.env.DB_PASSWORD = "";
+process.env.RABBITMQ_URL = "amqp://guest:guest@localhost:5672";
+process.env.SMTP_HOST = "localhost";
+process.env.SMTP_USER = "test@example.com";
+process.env.SMTP_PASSWORD = "test";
+process.env.QUANTUMCART_CUSTOMER_URL = "http://localhost:4201";
